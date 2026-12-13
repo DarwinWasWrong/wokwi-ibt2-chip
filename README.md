@@ -83,6 +83,11 @@ The GitHub workflow builds `chip.wasm` with
 [wokwi-chip-clang-action](https://github.com/wokwi/wokwi-chip-clang-action).
 Pushing a `v*` tag creates a release with `chip.zip`.
 
+## Credits
+
+Written by Claude (Anthropic's AI model, using Claude Code), working with
+Darwin WasWrong.
+
 ## License
 
 MIT
