@@ -1,0 +1,26 @@
+{
+  "version": 1,
+  "author": "Darwin WasWrong",
+  "editor": "wokwi",
+  "parts": [
+    { "type": "wokwi-arduino-uno", "id": "uno", "top": 120, "left": 0, "attrs": {} },
+    { "type": "chip-ibt2", "id": "drv1", "top": -86.4, "left": 124.8, "attrs": {} },
+    { "type": "chip-motor", "id": "motor1", "top": -86.4, "left": 336, "attrs": {} }
+  ],
+  "connections": [
+    [ "drv1:RPWM", "uno:5", "orange", [] ],
+    [ "drv1:LPWM", "uno:6", "orange", [] ],
+    [ "drv1:R_EN", "uno:7", "green", [] ],
+    [ "drv1:L_EN", "uno:8", "green", [] ],
+    [ "drv1:R_IS", "uno:A0", "violet", [] ],
+    [ "drv1:L_IS", "uno:A1", "violet", [] ],
+    [ "drv1:VCC", "uno:5V", "red", [] ],
+    [ "drv1:GND", "uno:GND.1", "black", [] ],
+    [ "drv1:M+", "motor1:M1", "gray", [] ],
+    [ "drv1:M-", "motor1:M2", "gray", [] ]
+  ],
+  "dependencies": {
+    "chip-ibt2": "github:DarwinWasWrong/wokwi-ibt2-chip@1.0.0",
+    "chip-motor": "github:DarwinWasWrong/wokwi-motor-chip@2.2.0"
+  }
+}
